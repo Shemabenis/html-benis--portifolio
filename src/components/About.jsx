@@ -46,7 +46,7 @@ export default function About() {
         <div className="about-cards">
           <Reveal as="figure" className="about-photo" tilt="card">
             <img
-              src={`${import.meta.env.BASE_URL}images/profile.jpg`}
+              src={`${import.meta.env.BASE_URL}images/get.jpg`}
               alt="Photo of UWIMANA SHEMA Benis"
               loading="lazy"
             />
