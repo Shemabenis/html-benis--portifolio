@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Placeholder image for the StudyFlow project">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131b2e"/>
+      <stop offset="1" stop-color="#0a0e1a"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="18%" r="65%">
+      <stop offset="0" stop-color="#c6ff4a" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#c6ff4a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="88%" cy="90%" r="65%">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#grid)"/>
+  <rect width="800" height="520" fill="url(#glowA)"/>
+  <rect width="800" height="520" fill="url(#glowB)"/>
+  <rect x="230" y="168" width="340" height="146" rx="16" fill="rgba(15,23,39,.9)" stroke="rgba(255,255,255,.14)" stroke-width="2"/>
+  <circle cx="264" cy="204" r="12" fill="rgba(198,255,74,.2)" stroke="#c6ff4a" stroke-width="2"/>
+  <path d="M258 204l4 4 8-9" fill="none" stroke="#c6ff4a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="290" y="194" width="170" height="10" rx="5" fill="rgba(255,255,255,.3)"/>
+  <rect x="290" y="212" width="110" height="8" rx="4" fill="rgba(255,255,255,.14)"/>
+  <circle cx="264" cy="250" r="12" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+  <rect x="290" y="244" width="140" height="10" rx="5" fill="rgba(255,255,255,.2)"/>
+  <rect x="480" y="190" width="64" height="22" rx="11" fill="rgba(198,255,74,.14)"/>
+  <rect x="480" y="236" width="64" height="22" rx="11" fill="rgba(251,191,36,.16)"/>
+  <rect x="254" y="288" width="292" height="4" rx="2" fill="rgba(255,255,255,.1)"/>
+  <rect x="520" y="404" width="240" height="38" rx="19" fill="rgba(198,255,74,.14)" stroke="rgba(198,255,74,.5)"/>
+  <text x="640" y="429" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#c6ff4a">StudyFlow image here</text>
+  <text x="400" y="90" text-anchor="middle" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#f5f6f8">StudyFlow</text>
+  <text x="400" y="122" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#9aa4b7">Replace public/images/project-studyflow.svg with your screenshot</text>
+</svg>

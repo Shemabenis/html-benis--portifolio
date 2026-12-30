@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Placeholder image for the Portfolio project">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131b2e"/>
+      <stop offset="1" stop-color="#0a0e1a"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="18%" r="65%">
+      <stop offset="0" stop-color="#8b7cff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#8b7cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="88%" cy="90%" r="65%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#grid)"/>
+  <rect width="800" height="520" fill="url(#glowA)"/>
+  <rect width="800" height="520" fill="url(#glowB)"/>
+  <rect x="240" y="176" width="320" height="136" rx="16" fill="rgba(15,23,39,.9)" stroke="rgba(255,255,255,.14)" stroke-width="2"/>
+  <circle cx="268" cy="202" r="5" fill="rgba(255,255,255,.3)"/>
+  <circle cx="284" cy="202" r="5" fill="rgba(255,255,255,.3)"/>
+  <circle cx="300" cy="202" r="5" fill="rgba(255,255,255,.3)"/>
+  <rect x="326" y="195" width="150" height="14" rx="7" fill="rgba(255,255,255,.08)"/>
+  <text x="262" y="252" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#f8fafc">Benis<tspan fill="#c6ff4a">.</tspan></text>
+  <rect x="262" y="268" width="120" height="24" rx="12" fill="#c6ff4a"/>
+  <rect x="446" y="266" width="70" height="22" rx="11" fill="rgba(255,255,255,.08)"/>
+  <rect x="520" y="404" width="240" height="38" rx="19" fill="rgba(198,255,74,.14)" stroke="rgba(198,255,74,.5)"/>
+  <text x="640" y="429" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#c6ff4a">Portfolio image here</text>
+  <text x="400" y="92" text-anchor="middle" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#f5f6f8">Portfolio v1</text>
+  <text x="400" y="124" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#9aa4b7">Replace public/images/project-portfolio.svg with your screenshot</text>
+</svg>

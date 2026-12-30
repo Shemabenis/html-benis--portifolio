@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Placeholder image for the CampusConnect project">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131b2e"/>
+      <stop offset="1" stop-color="#0a0e1a"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="18%" r="65%">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="88%" cy="90%" r="65%">
+      <stop offset="0" stop-color="#f472b6" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#grid)"/>
+  <rect width="800" height="520" fill="url(#glowA)"/>
+  <rect width="800" height="520" fill="url(#glowB)"/>
+  <rect x="230" y="176" width="340" height="60" rx="14" fill="rgba(15,23,39,.9)" stroke="rgba(255,255,255,.14)" stroke-width="2"/>
+  <rect x="248" y="192" width="26" height="26" rx="8" fill="rgba(251,191,36,.18)"/>
+  <rect x="288" y="194" width="150" height="10" rx="5" fill="rgba(255,255,255,.32)"/>
+  <rect x="288" y="212" width="96" height="8" rx="4" fill="rgba(255,255,255,.15)"/>
+  <rect x="486" y="198" width="64" height="20" rx="10" fill="rgba(198,255,74,.14)"/>
+  <rect x="230" y="250" width="340" height="60" rx="14" fill="rgba(15,23,39,.9)" stroke="rgba(255,255,255,.14)" stroke-width="2"/>
+  <rect x="248" y="266" width="26" height="26" rx="8" fill="rgba(244,114,182,.18)"/>
+  <rect x="288" y="268" width="170" height="10" rx="5" fill="rgba(255,255,255,.32)"/>
+  <rect x="288" y="286" width="110" height="8" rx="4" fill="rgba(255,255,255,.15)"/>
+  <rect x="486" y="272" width="64" height="20" rx="10" fill="rgba(125,211,252,.14)"/>
+  <rect x="520" y="404" width="240" height="38" rx="19" fill="rgba(198,255,74,.14)" stroke="rgba(198,255,74,.5)"/>
+  <text x="640" y="429" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#c6ff4a">CampusConnect image here</text>
+  <text x="400" y="92" text-anchor="middle" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#f5f6f8">CampusConnect</text>
+  <text x="400" y="124" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#9aa4b7">Replace public/images/project-campusconnect.svg with your screenshot</text>
+</svg>
