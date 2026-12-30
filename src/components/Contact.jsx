@@ -85,9 +85,9 @@ export default function Contact({ onOpenChat }) {
               <span className="contact-link-text"><small>GitHub</small><strong>See my code</strong></span>
               <Icon name="arrow-up-right" />
             </a>
-            <a className="contact-link" href="https://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer">
-              <span className="contact-link-icon blue"><Icon name="linkedin" /></span>
-              <span className="contact-link-text"><small>LinkedIn</small><strong>Let's connect</strong></span>
+            <a className="contact-link" href="https://www.instagram.com/in/" target="_blank" rel="noopener noreferrer">
+              <span className="contact-link-icon blue"><Icon name="instagram" /></span>
+              <span className="contact-link-text"><small>Instagram</small><strong>Follow me</strong></span>
               <Icon name="arrow-up-right" />
             </a>
           </div>

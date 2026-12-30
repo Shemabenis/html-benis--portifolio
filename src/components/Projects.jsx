@@ -14,7 +14,7 @@ export default function Projects() {
             <div className="project-visual has-image">
               <img
                 className="project-image"
-                src="/images/project-rwanda-booking.jpg"
+                src={`${import.meta.env.BASE_URL}images/project-rwanda-booking.jpg`}
                 alt="Screenshot of the RwandaBooking homepage"
                 loading="lazy"
               />
