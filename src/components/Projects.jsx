@@ -29,7 +29,7 @@ export default function Projects() {
           </Reveal>
         </div>
         <Reveal as="p" className="projects-foot">
-          Want to see more? Visit my <a className="text-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> or get in touch for details about these projects.
+          Want to see more? Visit my <a className="text-link" href="https://github.com/Shemabenis" target="_blank" rel="noopener noreferrer">GitHub</a> or get in touch for details about these projects.
         </Reveal>
       </div>
     </section>

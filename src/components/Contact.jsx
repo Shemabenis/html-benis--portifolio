@@ -80,9 +80,9 @@ export default function Contact({ onOpenChat }) {
               <span className="contact-link-text"><small>Email</small><strong>{EMAIL}</strong></span>
               <Icon name="arrow-up-right" />
             </a>
-            <a className="contact-link" href="https://github.com/dashboard" target="_blank" rel="noopener noreferrer">
+            <a className="contact-link" href="https://github.com/Shemabenis" target="_blank" rel="noopener noreferrer">
               <span className="contact-link-icon blue"><Icon name="github" /></span>
-              <span className="contact-link-text"><small>GitHub</small><strong>See my code</strong></span>
+              <span className="contact-link-text"><small>GitHub</small><strong>@Shemabenis</strong></span>
               <Icon name="arrow-up-right" />
             </a>
             <a className="contact-link" href="https://www.instagram.com/shema_benis/" target="_blank" rel="noopener noreferrer">
